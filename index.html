@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Farbenspiel
+    </h1>
+    <script src="index.js"></script>
+
+
+<p></p>
+
+<button onclick="RandomizeColor()">Randomize</button>
+<button onclick="myFunction()">Try it</button>
+<p></p>
+
+
+    <div style="display: inline-block; padding-right:30px ;"><table>
+  <tr>
+    <th>
+        <div class="dropdown">
+            <button class="dropbtn" id="color1" style="background-color: blue;"></button>
+            <div class="dropdown-content">
+                <p style="color:#0000ff"> blue <input type="radio" id="Color1B" name="color1" value="1" checked="true" onclick="changecolor('color1','blue')"> </p>
+                <p style="color:green"> green <input type="radio" id="Color1G" name="color1" value="2" onclick="changecolor('color1','green')"> </p>
+                <p style="color:red"> red <input type="radio" id="Color1R" name="color1" value="3" onclick="changecolor('color1','red')"> </p>
+                <p style="color:purple"> purple <input type="radio" id="Color1Y" name="color1" value="4" onclick="changecolor('color1','purple')"> </p>
+            </div>
+        </div>
+    </th>
+    <th>
+        <div class="dropdown">
+            <button class="dropbtn" id="color2" style="background-color: green;"></button>
+            <div class="dropdown-content">
+                <p style="color:blue"> blue <input type="radio" id="Color2B" name="color2" value="1" onclick="changecolor('color2','blue')"> </p>
+                <p style="color:green"> green <input type="radio" id="Color2G" name="color2" value="2" checked="true" onclick="changecolor('color2','green')"> </p>
+                <p style="color:red"> red <input type="radio" id="Color2R" name="color2" value="3" onclick="changecolor('color2','red')"> </p>
+                <p style="color:purple"> purple <input type="radio" id="Color2Y" name="color2" value="4" onclick="changecolor('color2','purple')"> </p>
+            </div>
+        </div>        
+    </th>
+    <th>
+        <div class="dropdown">
+            <button class="dropbtn" id="color3" style="background-color: red;"></button>
+            <div class="dropdown-content">        
+                <p style="color:blue"> blue <input type="radio" id="Color3B" name="color3" value="1" onclick="changecolor('color3','blue')"> </p>
+                <p style="color:green"> green <input type="radio" id="Color1G" name="color3" value="2" onclick="changecolor('color3','green')"> </p>
+                <p style="color:red"> red <input type="radio" id="Color3R" name="color3" value="3" checked="true" onclick="changecolor('color3','red')"> </p>
+                <p style="color:purple"> purple <input type="radio" id="Color3Y" name="color3" value="4" onclick="changecolor('color3','purple')"> </p>
+            </div>
+        </div>
+    </th>
+    <th>        
+        <div class="dropdown">
+            <button class="dropbtn" id="color4" style="background-color: purple;"></button>
+            <div class="dropdown-content">        
+                <p style="color:blue"> blue <input type="radio" id="Color4B" name="color4" value="1" onclick="changecolor('color4','blue')"> </p>
+                <p style="color:green"> green <input type="radio" id="Color4G" name="color4" value="2" onclick="changecolor('color4','green')"> </p>
+                <p style="color:red"> red <input type="radio" id="Color4R" name="color4" value="3" onclick="changecolor('color4','red')"> </p>
+                <p style="color:purple">purple <input type="radio" id="Color4Y" name="color4" value="4" checked="true" onclick="changecolor('color4','purple')"> </p>
+            </div>
+        </div>
+    </th>
+    <th>correct ammount</th>
+  </tr>
+  <tr>
+    <td class="circle" id="r10"></td>
+    <td class="circle" id="r11"></td>
+    <td class="circle" id="r12"></td>
+    <td class="circle" id="r13"></td>
+    <td id="r1c"></td>
+  </tr>
+  <tr>
+    <td class="circle" id="r20"></td>
+    <td class="circle" id="r21"></td>
+    <td class="circle" id="r22"></td>
+    <td class="circle" id="r23"></td>
+    <td id="r2c"></td>
+  </tr>
+  <tr>
+    <td class="circle" id="r30"></td>
+    <td class="circle" id="r31"></td>
+    <td class="circle" id="r32"></td>
+    <td class="circle" id="r33"></td>
+    <td id="r3c"></td>
+  </tr>
+  <tr>
+    <td class="circle" id="r40"></td>
+    <td class="circle" id="r41"></td>
+    <td class="circle" id="r42"></td>
+    <td class="circle" id="r43"></td>
+    <td id="r4c"></td>
+  </tr>
+  <tr>
+    <td class="circle" id="r50"></td>
+    <td class="circle" id="r51"></td>
+    <td class="circle" id="r52"></td>
+    <td class="circle" id="r53"></td>
+    <td id="r5c"></td>
+  </tr>
+  <tr>
+    <td class="circle" id="r60"></td>
+    <td class="circle" id="r61"></td>
+    <td class="circle" id="r62"></td>
+    <td class="circle" id="r63"></td>
+    <td id="r6c"></td>
+  </tr>
+  <tr>
+    <td class="circle" id="r70"></td>
+    <td class="circle" id="r71"></td>
+    <td class="circle" id="r72"></td>
+    <td class="circle" id="r73"></td>
+    <td id="r7c"></td>
+  </tr>
+
+</table></div>
+
+
+</div>
+
+
+<script src="index.js"></script>
+
+</body>
+</html>
+
+
